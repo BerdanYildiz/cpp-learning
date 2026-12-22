@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug sum",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/sum",
+      "cwd": "${workspaceFolder}",
+      "MIMode": "gdb"
+    }
+  ]
+}
